@@ -135,4 +135,3 @@ def send_alert(password, message):
     return 2
 
 sys.exit(main())
-
