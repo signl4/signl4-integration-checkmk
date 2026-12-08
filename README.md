@@ -24,7 +24,7 @@ In the following we describe the setup and configuration of the SIGNL4 Package f
 
 4. Create a Notification Rule and configure SIGNL4 Alerting as Notification Method. You would need to set the Team Secret to the team secret of your SIGNL4 team. This is the last part of your webhook URL (https://connect.signl4.com/webhook/<team-secret>). Also select one user in order to trigger the rule. Please note that the alert notification is sent to the SIGNL4 team according to the team secret, no matter what user(s) you have selected.
 
-![Notifications](checkmk_package.png)
+![Notifications](checkmk_notifications.png)
 
 6. Now you can test it by simulating an alert in checkmk. When checkmk detects an issue, the information will be forwarded to your SIGNL4 team.
 
